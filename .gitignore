@@ -1,0 +1,4 @@
+.venv/
+.idea/
+ad.sqlite3
+video/
